@@ -1,0 +1,5 @@
+{
+  "name": "ProArt Canvas",
+  "description": "A professional-grade doodle board featuring vector-like drawing, canvas rotation, zooming, shape tools, and undo/redo capabilities.",
+  "requestFramePermissions": []
+}
